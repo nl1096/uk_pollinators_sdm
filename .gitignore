@@ -1,0 +1,10 @@
+.Rproj.user/
+.Rhistory
+.RData
+renv/library/
+data_raw/
+rasters/*
+*.tif
+*.nc
+*.zip
+.Rproj.user
